@@ -17,7 +17,7 @@ The project includes:
 - Data exploration and visualization
 - Correlation analysis
 - Feature preprocessing
-- One-Hot Encoding
+- Label Encoding
 - Feature Scaling
 - Machine Learning model development
 - Cross-validation for performance evaluation
@@ -143,7 +143,7 @@ Visualizations included:
 
 Categorical variables were converted into numerical format using:
 
-- One-Hot Encoding
+- Label Encoding
 
 Columns encoded:
 
